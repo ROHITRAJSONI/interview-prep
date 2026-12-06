@@ -1,3 +1,4 @@
 # Practice log
 
 - 2026-12-06: Spring Boot — [session](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/spring-boot/sessions/spring-boot/2026-12-06.md)
+- 2026-12-06 14:19 IST: Spring Boot — attempt Q1 - not run ([attempt-20261206-194854.java](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/spring-boot/sessions/spring-boot/2026-12-06/attempt-20261206-194854.java))
