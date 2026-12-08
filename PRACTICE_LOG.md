@@ -3,3 +3,4 @@
 - 2026-12-06: Spring Boot — [session](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/spring-boot/sessions/spring-boot/2026-12-06.md)
 - 2026-12-06 14:19 IST: Spring Boot — attempt Q1 - not run ([attempt-20261206-194854.java](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/spring-boot/sessions/spring-boot/2026-12-06/attempt-20261206-194854.java))
 - 2026-12-07: Apache Kafka — [session](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/kafka/sessions/kafka/2026-12-07.md)
+- 2026-12-08: DynamoDB — [session](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/dynamodb/sessions/dynamodb/2026-12-08.md)
