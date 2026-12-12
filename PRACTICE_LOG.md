@@ -7,3 +7,4 @@
 - 2026-12-09: JavaScript — [session](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/javascript/sessions/javascript/2026-12-09.md)
 - 2026-12-10: Multithreading & Concurrency — [session](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/multithreading/sessions/multithreading/2026-12-10.md)
 - 2026-12-11: AWS Lambda — [session](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/lambda/sessions/lambda/2026-12-11.md)
+- 2026-12-12: Microservices Architecture — [session](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/microservices/sessions/microservices/2026-12-12.md)
