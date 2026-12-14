@@ -9,3 +9,4 @@
 - 2026-12-11: AWS Lambda — [session](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/lambda/sessions/lambda/2026-12-11.md)
 - 2026-12-12: Microservices Architecture — [session](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/microservices/sessions/microservices/2026-12-12.md)
 - 2026-12-13: MongoDB — [session](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/mongodb/sessions/mongodb/2026-12-13.md)
+- 2026-12-14: AWS SQS — [session](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/sqs/sessions/sqs/2026-12-14.md)
