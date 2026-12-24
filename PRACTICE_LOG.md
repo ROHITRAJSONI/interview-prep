@@ -19,3 +19,4 @@
 - 2026-12-21: Apache Kafka — [session](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/kafka/sessions/kafka/2026-12-21.md)
 - 2026-12-22: DynamoDB — [session](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/dynamodb/sessions/dynamodb/2026-12-22.md)
 - 2026-12-23: JavaScript — [session](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/javascript/sessions/javascript/2026-12-23.md)
+- 2026-12-24: MySQL — [session](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/mysql/sessions/mysql/2026-12-24.md)
