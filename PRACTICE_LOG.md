@@ -21,3 +21,4 @@
 - 2026-12-23: JavaScript — [session](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/javascript/sessions/javascript/2026-12-23.md)
 - 2026-12-24: MySQL — [session](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/mysql/sessions/mysql/2026-12-24.md)
 - 2026-12-25: AWS Lambda — [session](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/lambda/sessions/lambda/2026-12-25.md)
+- 2026-12-26: Microservices Architecture — [session](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/microservices/sessions/microservices/2026-12-26.md)
