@@ -24,3 +24,4 @@
 - 2026-12-26: Microservices Architecture — [session](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/microservices/sessions/microservices/2026-12-26.md)
 - 2026-12-27: MongoDB — [session](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/mongodb/sessions/mongodb/2026-12-27.md)
 - 2026-12-28: AWS SQS — [session](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/sqs/sessions/sqs/2026-12-28.md)
+- 2026-12-29: Dependency Injection (Dagger, Guice) — [session](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/dependency-injection/sessions/dependency-injection/2026-12-29.md)
