@@ -27,3 +27,4 @@
 - 2026-12-29: Dependency Injection (Dagger, Guice) — [session](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/dependency-injection/sessions/dependency-injection/2026-12-29.md)
 - 2026-12-30: Groovy — [session](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/groovy/sessions/groovy/2026-12-30.md)
 - 2026-12-31: Java (8 / 11 / 17) — [session](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/java/sessions/java/2026-12-31.md)
+- 2027-01-01: Multithreading & Concurrency — [session](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/multithreading/sessions/multithreading/2027-01-01.md)
