@@ -28,3 +28,4 @@
 - 2026-12-30: Groovy — [session](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/groovy/sessions/groovy/2026-12-30.md)
 - 2026-12-31: Java (8 / 11 / 17) — [session](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/java/sessions/java/2026-12-31.md)
 - 2027-01-01: Multithreading & Concurrency — [session](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/multithreading/sessions/multithreading/2027-01-01.md)
+- 2027-01-02: Design Patterns — [session](https://github.com/ROHITRAJSONI/interview-prep/blob/practice/design-patterns/sessions/design-patterns/2027-01-02.md)
